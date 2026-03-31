@@ -1,7 +1,7 @@
 # oss-audit-[rollnumber]
 
-**Student Name:** [Your Name]
-**Roll Number:** [Your Roll Number]
+**Student Name:** AKSHAT SINGH TOMAR
+**Roll Number:** 24BCE11456
 **Course:** Open Source Software — NGMC Capstone
 **Chosen Software:** Git (GPL v2)
 
@@ -16,7 +16,7 @@ This repository contains the shell scripts and supporting files for the Open Sou
 ## Repository Structure
 
 ```
-oss-audit-[rollnumber]/
+oss-audit-hardware/
 │
 ├── scripts/
 │   ├── script1_system_identity.sh       # System welcome screen
@@ -24,9 +24,6 @@ oss-audit-[rollnumber]/
 │   ├── script3_disk_permission_auditor.sh  # Directory permissions audit
 │   ├── script4_log_analyzer.sh          # Log file keyword analyzer
 │   └── script5_manifesto_generator.sh   # Interactive manifesto generator
-│
-├── report/
-│   └── OSS_Audit_Git_Report.md          # Full written report (Markdown)
 │
 └── README.md
 ```
@@ -74,7 +71,7 @@ No arguments needed. Detects macOS or Linux automatically and prints a formatted
 ╔══════════════════════════════════════════════════════════╗
 ║           OPEN SOURCE AUDIT — SYSTEM IDENTITY           ║
 ╚══════════════════════════════════════════════════════════╝
-  Student  : Jane Smith (21BCE1234)
+  Student  : AKSHAT (24BCE11456)
   OS       : macOS 14.4
   Kernel   : 23.4.0
   User     : jane
